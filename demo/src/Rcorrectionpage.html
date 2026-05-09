@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Correction Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #eef2f3;
+        }
+
+        .header {
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-left: 5px solid #ff7e5f;
+            padding-left: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #ff7e5f;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e76b50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Resume Correction Page</h1>
+    <p>Edit your details below</p>
+</div>
+
+<div class="container">
+
+<form>
+
+    <div class="card">
+        <h2>Personal Info</h2>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Phone Number">
+    </div>
+
+    <div class="card">
+        <h2>Career Objective</h2>
+        <textarea rows="3" placeholder="Enter your objective"></textarea>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <textarea rows="3" placeholder="Enter your education details"></textarea>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <textarea rows="3" placeholder="Enter your skills"></textarea>
+    </div>
+
+    <div class="card">
+        <h2>Projects</h2>
+        <textarea rows="3" placeholder="Enter your projects"></textarea>
+    </div>
+
+    <div class="card">
+        <h2>Personal Details</h2>
+        <input type="text" placeholder="Date of Birth">
+        <textarea rows="2" placeholder="Address"></textarea>
+    </div>
+
+    <div class="card" style="text-align:center;">
+        <button type="submit">Save Changes</button>
+    </div>
+
+</form>
+
+</div>
+
+</body>
+</html>
